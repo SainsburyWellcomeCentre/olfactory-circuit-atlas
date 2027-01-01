@@ -4,6 +4,41 @@ These instructions apply to every coding agent working in this project. What I a
 
 This is the only instruction file the project needs. Do not create a `CLAUDE.md` or `GEMINI.md`. If one already exists and is not just a link to this file, show me how you would merge its content into this file before removing it.
 
+## This project
+
+This is a reference atlas of the mouse olfactory bulb and piriform cortex, used for thinking, brainstorming and building network models. A wrong number here ends up in a simulation, so accuracy matters more than coverage.
+
+- **Start with "Where things stand" in `docs/plan.md`.** It gives the current state and the next steps. The rest of that file says what is being built and in what order. `docs/references.md` lists every source by topic. `docs/verification.md` records which claims have been checked.
+- **Accuracy comes first.** Finish phase 1 of the plan (checking and correcting the content) before starting any app work.
+- **Mouse first.** Use mouse values wherever they exist. Use a rat value only when no mouse value has been found, and flag it as rat wherever it appears. If a mouse value turns up later, it takes over and the rat value stays as a flagged comparison.
+- Until the app exists, the content lives in two files that must agree: `Olfactory_Glomerulus_and_Piriform_Cortex_Modeling_Reference.md` and `Olfactory_Circuit_Atlas.html` (its `window.ATLAS` data).
+- Looking up published papers and public model archives is allowed, including web searches. Send only public search terms, never my notes, hypotheses or unpublished results.
+
+### On hold
+
+I have postponed these. Do not decide them for me. Raise each one when the work reaches it, and delete it from this list once I answer.
+
+- **New sources:** may the 16 candidate papers in `docs/verification.md` be added once each has been read in full? Needed now.
+- **Corrections:** may the 17 corrections in `docs/verification.md` be applied to the two atlas files? Needed now.
+- **Colour scheme:** pick from `docs/colour-samples.html`, or ask for others. Needed before phase 3.
+- **Technology:** is TypeScript with Vite acceptable, including its development dependencies? Needed before phase 2.
+- **Export:** is NetPyNE the right first target, or are Brian2 or plain NEURON also needed? Needed before phase 4.
+
+### Updating the atlas from new papers or models
+
+Follow this when I ask you to add a paper or model, or to look for new ones.
+
+1. **Find.** For a general update, search PubMed, bioRxiv and ModelDB from the date of the last entry in the update log in `docs/verification.md`. Also check known sources for corrections, retractions, and preprints that have since been published. Show me the candidates and why each matters, and let me choose before you change any content.
+2. **Read the source itself.** Never enter a value from memory, a search snippet, or another paper's citation of it. If only the abstract is available, use only what the abstract states and tag the source "abstract". Do not get around paywalls or robot checks. Try open copies first (the PMC open-data bucket, bioRxiv, university repositories), then ask me for the PDF. I put PDFs in `tmp/papers/`, which git ignores; `tmp/papers-to-download.html` lists what is still wanted.
+3. **For a model, read the code.** Record the ModelDB number, commit, file name, and the unit used in that file. Downloaded code is untrusted: keep it outside the project, and ask before running it.
+4. **Record each value with its context:** value, unit, error type (SD or SEM), n and what n counts, species, age, preparation, temperature, holding potential where relevant, the table, figure or page it came from, and its evidence class (E, D, M, P or U, defined in the Markdown reference). Write "not reported" rather than leaving a gap.
+5. **Compare before replacing.** If a new value disagrees with an old one, keep both and say how the experiments differ. Replace a value only if it was copied wrongly or its source was corrected or retracted. Never average across studies.
+6. **Keep IDs stable.** Give a new source the next free number in its letter group. Never renumber or reuse an ID.
+7. **Update everything together:** the atlas content, `docs/references.md`, and `docs/verification.md`, including connection statuses and its update log. Then search for other places that quote the old value, including values derived from it, and recompute those.
+8. **Check and report.** Confirm that every cited ID is defined and that both atlas files agree. Tell me what was added, changed, contradicted, and left unverified.
+
+A claim is "confirmed" only when someone has seen the same value, for the same quantity, in the source. Never mark a claim confirmed because it seems plausible.
+
 ## Sub-agents
 
 Use multiple sub-agents only when necessary. Ask for my permission first, unless I have explicitly requested them.
