@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-56 0 1172 576" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="15">
+<style>
+.fg-r{fill:#f3f4f5;stroke:#d9dbdd}.fg-e,.fg-i{fill:#fff;stroke-width:1.6}.fg-e{stroke:#0b7660}.fg-i{stroke:#b03367}
+.fg-pe,.fg-pi{fill:none;stroke-width:2}.fg-pe{stroke:#0b7660;marker-end:url(#fg-a)}.fg-pi{stroke:#b03367;marker-end:url(#fg-b)}.fg-n{marker-end:none}
+.fg-ma{fill:#0b7660}.fg-mb{stroke:#b03367;stroke-width:2.4}text{fill:#1b1c1d;text-anchor:middle}.fg-h{font-weight:600;font-size:16px}.fg-h,.fg-l{text-anchor:start}
+@media(prefers-color-scheme:dark){.fg-r{fill:#232527;stroke:#383b3e}.fg-e,.fg-i{fill:#191a1b}.fg-e,.fg-pe{stroke:#62d9bc}.fg-i,.fg-pi,.fg-mb{stroke:#f39abb}.fg-ma{fill:#62d9bc}text{fill:#e6e6e4}}
+</style>
+<defs><marker id="fg-a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path class="fg-ma" d="M0 0L10 5L0 10z"/></marker>
+<marker id="fg-b" viewBox="0 0 4 14" refX="2" refY="7" markerWidth="4" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path class="fg-mb" d="M2 0V14"/></marker></defs>
+<text class="fg-h" x="0" y="30">Olfactory bulb</text><text class="fg-h" x="590" y="30">Piriform cortex</text>
+<rect class="fg-r" x="0" y="46" width="520" height="168"/><text x="-26" y="135.0">GL</text>
+<rect class="fg-r" x="0" y="214" width="520" height="104"/><text x="-26" y="271.0">EPL</text>
+<rect class="fg-r" x="0" y="318" width="520" height="92"/><text x="-26" y="369.0">MCL</text>
+<rect class="fg-r" x="0" y="410" width="520" height="124"/><text x="-26" y="477.0">GCL</text>
+<rect class="fg-r" x="590" y="46" width="470" height="104"/><text x="1084" y="103.0">L1a</text>
+<rect class="fg-r" x="590" y="150" width="470" height="64"/><text x="1084" y="187.0">L1b</text>
+<rect class="fg-r" x="590" y="214" width="470" height="126"/><text x="1084" y="282.0">L2</text>
+<rect class="fg-r" x="590" y="340" width="470" height="194"/><text x="1084" y="442.0">L3</text>
+<path class="fg-pe" d="M130 118L194 90"/>
+<path class="fg-pe" d="M130 141L194 167"/>
+<path class="fg-pe" d="M130 129H384"/>
+<path class="fg-pe" d="M240 154V108"/>
+<path class="fg-pe" d="M310 168L384 145"/>
+<path class="fg-pe" d="M118 152L228 338"/>
+<path class="fg-pe" d="M256 198V338"/>
+<path class="fg-pe" d="M310 190L394 239"/>
+<path class="fg-pe" d="M200 374L84 294"/>
+<path class="fg-pe" d="M240 388V440"/>
+<path class="fg-pe" d="M500 262H555V130H650V242"/>
+<path class="fg-pe fg-n" d="M310 366H555V262"/>
+<path class="fg-pe" d="M650 130H950V242"/>
+<path class="fg-pe" d="M800 130V106"/>
+<path class="fg-pe" d="M730 270H874"/>
+<path class="fg-pe" d="M990 262C1030 250 1030 292 996 282"/>
+<path class="fg-pe" d="M694 292V394"/>
+<path class="fg-pe" d="M886 292L756 404"/>
+<path class="fg-pe" d="M955 292V514H445V496"/>
+<path class="fg-pe" d="M445 514H255V496"/>
+<path class="fg-pi" d="M278 102V148"/>
+<path class="fg-pi" d="M446 152V238"/>
+<path class="fg-pi" d="M402 152L300 338"/>
+<path class="fg-pi" d="M138 288L194 350"/>
+<path class="fg-pi" d="M272 446V394"/>
+<path class="fg-pi" d="M390 468H316"/>
+<path class="fg-pi" d="M735 79H696V242"/>
+<path class="fg-pi" d="M865 79H910V242"/>
+<path class="fg-pi" d="M656 400V298"/>
+<path class="fg-pi" d="M750 424L920 298"/>
+<rect class="fg-e" x="30" y="108" width="100" height="44" rx="4"/><text x="80.0" y="135.0">OSN axons</text>
+<rect class="fg-i" x="200" y="60" width="110" height="42" rx="4"/><text x="255.0" y="86.0">SAC</text>
+<rect class="fg-e" x="200" y="154" width="110" height="44" rx="4"/><text x="255.0" y="181.0">ET</text>
+<rect class="fg-i" x="390" y="108" width="110" height="44" rx="4"/><text x="445.0" y="135.0">PG</text>
+<rect class="fg-i" x="20" y="244" width="130" height="44" rx="4"/><text x="85.0" y="271.0">PV cells</text>
+<rect class="fg-e" x="390" y="244" width="110" height="44" rx="4"/><text x="445.0" y="271.0">TC</text>
+<rect class="fg-e" x="200" y="344" width="110" height="44" rx="4"/><text x="255.0" y="371.0">MC</text>
+<rect class="fg-i" x="200" y="446" width="110" height="44" rx="4"/><text x="255.0" y="473.0">GC</text>
+<rect class="fg-i" x="390" y="446" width="110" height="44" rx="4"/><text x="445.0" y="473.0">dSAC</text>
+<rect class="fg-i" x="735" y="58" width="130" height="42" rx="4"/><text x="800.0" y="84.0">HZ, NG</text>
+<rect class="fg-e" x="620" y="248" width="110" height="44" rx="4"/><text x="675.0" y="275.0">SL</text>
+<rect class="fg-e" x="880" y="248" width="110" height="44" rx="4"/><text x="935.0" y="275.0">SP</text>
+<rect class="fg-i" x="620" y="400" width="130" height="44" rx="4"/><text x="685.0" y="427.0">fMP, rMP</text>
+<text x="555" y="120">LOT</text><path class="fg-pe" d="M0 560H42"/><text class="fg-l" x="54" y="565">excites</text><path class="fg-pi" d="M140 560H182"/><text class="fg-l" x="194" y="565">inhibits</text>
+</svg>

@@ -2,12 +2,14 @@
 
 Every source cited by the two atlas files, grouped by topic. The IDs (such as `G08`) are the ones already used in the atlas, so existing citations keep working; they are never renumbered or reused. `G14` was never assigned.
 
-Bibliographic details were retrieved on 31 December 2026 from Europe PMC, PubMed, bioRxiv and the ModelDB interface. They were not typed from memory. No paper in sections 1 to 12 carried a retraction notice in its Europe PMC record on that date. The papers behind the ModelDB archives were not checked for this.
+For reading, [references.html](references.html) shows the same list with search, filters and clickable links. It is generated from this file by `scripts/build_html.py`; edit this file, not the HTML.
+
+Bibliographic details were retrieved on 31 December 2026 from Europe PMC, PubMed, bioRxiv and the ModelDB interface. They were not typed from memory. `G38` to `G45` and `C20` to `C27` were added on 1 January 2027 from PubMed. No paper in sections 1 to 13 carried a retraction notice in its Europe PMC or PubMed record on the date it was retrieved. The papers behind the ModelDB archives were not checked for this.
 
 Each entry ends with two tags:
 
-- **Species**, from PubMed's subject headings. "Not tagged" means PubMed lists neither mouse nor rat.
-- **Access**: how much of the paper was available for checking. *Full text* means the atlas values we looked up were searched for in the body of the paper. *Preprint version* and *thesis version* mean the same work was read in that earlier form, which may differ slightly from the published paper. *Abstract* means the body has not been read, so only claims the abstract supports can be confirmed. Per-claim results are in [verification.md](verification.md).
+- **Species**, from PubMed's subject headings, or from the paper itself for `C27`, which has none. "Not tagged" means PubMed lists neither mouse nor rat.
+- **Access**: how much of the paper was available for checking. *Full text* means the atlas values we looked up were searched for in the body of the paper. *Abstract* means the body has not been read, so only claims the abstract supports can be confirmed. Per-claim results are in [verification.md](verification.md).
 
 ## Contents
 
@@ -15,17 +17,18 @@ Each entry ends with two tags:
 2. [Glomerular cell types and circuits](#2-glomerular-cell-types-and-circuits)
 3. [Olfactory nerve synapse](#3-olfactory-nerve-synapse)
 4. [Mitral and tufted cell output](#4-mitral-and-tufted-cell-output)
-5. [Deep bulb inhibition and cortical feedback](#5-deep-bulb-inhibition-and-cortical-feedback)
+5. [Deep bulb inhibition, cortical feedback and neuromodulation](#5-deep-bulb-inhibition-cortical-feedback-and-neuromodulation)
 6. [Bulb-to-cortex connectivity](#6-bulb-to-cortex-connectivity)
 7. [Piriform cell types and dendrites](#7-piriform-cell-types-and-dendrites)
 8. [Piriform synapses, circuits and neuron counts](#8-piriform-synapses-circuits-and-neuron-counts)
-9. [Odour coding](#9-odour-coding)
-10. [Plasticity, learning and neuromodulation](#10-plasticity-learning-and-neuromodulation)
-11. [Sleep, sharp waves and oscillations](#11-sleep-sharp-waves-and-oscillations)
-12. [Computational papers](#12-computational-papers)
-13. [ModelDB archives](#13-modeldb-archives)
-14. [Datasets](#14-datasets)
-15. [Supporting papers without an atlas ID](#15-supporting-papers-without-an-atlas-id)
+9. [Long-range inputs to piriform cortex](#9-long-range-inputs-to-piriform-cortex)
+10. [Odour coding](#10-odour-coding)
+11. [Plasticity, learning and neuromodulation](#11-plasticity-learning-and-neuromodulation)
+12. [Sleep, sharp waves and oscillations](#12-sleep-sharp-waves-and-oscillations)
+13. [Computational papers](#13-computational-papers)
+14. [ModelDB archives](#14-modeldb-archives)
+15. [Datasets](#15-datasets)
+16. [Supporting papers without an atlas ID](#16-supporting-papers-without-an-atlas-id)
 
 ## 1. Glomerular anatomy and cell counts
 
@@ -50,7 +53,7 @@ External tufted, periglomerular and superficial short-axon cells, and the synaps
 - **G15** Kiyokage E, Pan YZ, Shao Z et al. (2010). Molecular identity of periglomerular and short axon cells. *J Neurosci 30:1185-1196*. [doi:10.1523/jneurosci.3497-09.2010](https://doi.org/10.1523/jneurosci.3497-09.2010), PMID 20089927. [mouse; full text]
 - **G16** Banerjee A, Marbach F, Anselmi F et al. (2015). An Interglomerular Circuit Gates Glomerular Output and Implements Gain Control in the Mouse Olfactory Bulb. *Neuron 87:193-207*. [doi:10.1016/j.neuron.2015.06.019](https://doi.org/10.1016/j.neuron.2015.06.019), PMID 26139373. [mouse; full text]
 - **G17** Benito N, Gaborieau E, Sanz Diez A et al. (2018). A Pool of Postnatally Generated Interneurons Persists in an Immature Stage in the Olfactory Bulb. *J Neurosci 38:9870-9882*. [doi:10.1523/jneurosci.1216-18.2018](https://doi.org/10.1523/jneurosci.1216-18.2018), PMID 30282727. [mouse; full text]
-- **G20** Vaaga CE, Yorgason JT, Williams JT et al. (2017). Presynaptic gain control by endogenous cotransmission of dopamine and GABA in the olfactory bulb. *J Neurophysiol 117:1163-1170*. [doi:10.1152/jn.00694.2016](https://doi.org/10.1152/jn.00694.2016), PMID 28031402. [mouse; thesis version]
+- **G20** Vaaga CE, Yorgason JT, Williams JT et al. (2017). Presynaptic gain control by endogenous cotransmission of dopamine and GABA in the olfactory bulb. *J Neurophysiol 117:1163-1170*. [doi:10.1152/jn.00694.2016](https://doi.org/10.1152/jn.00694.2016), PMID 28031402. [mouse; full text]
 - **G21** Whitesell JD, Sorensen KA, Jarvie BC et al. (2013). Interglomerular lateral inhibition targeted on external tufted cells in the olfactory bulb. *J Neurosci 33:1552-1563*. [doi:10.1523/jneurosci.3410-12.2013](https://doi.org/10.1523/jneurosci.3410-12.2013), PMID 23345229. [rat; full text]
 - **G25** Krosnowski K, Ashby S, Sathyanesan A et al. (2012). Diverse populations of intrinsic cholinergic interneurons in the mouse olfactory bulb. *Neuroscience 213:161-178*. [doi:10.1016/j.neuroscience.2012.04.024](https://doi.org/10.1016/j.neuroscience.2012.04.024), PMID 22525133. [mouse; full text]
 - **G26** Gire DH, Franks KM, Zak JD et al. (2012). Mitral cells in the olfactory bulb are mainly excited through a multistep signaling path. *J Neurosci 32:2964-2975*. [doi:10.1523/jneurosci.5580-11.2012](https://doi.org/10.1523/jneurosci.5580-11.2012), PMID 22378870. [mouse + rat; full text]
@@ -58,13 +61,16 @@ External tufted, periglomerular and superficial short-axon cells, and the synaps
 - **G28** Hayar A, Shipley MT, Ennis M (2005). Olfactory bulb external tufted cells are synchronized by multiple intraglomerular mechanisms. *J Neurosci 25:8197-8208*. [doi:10.1523/jneurosci.2374-05.2005](https://doi.org/10.1523/jneurosci.2374-05.2005), PMID 16148227. [rat; full text]
 - **G29** Murphy GJ, Darcy DP, Isaacson JS (2005). Intraglomerular inhibition: signaling mechanisms of an olfactory microcircuit. *Nat Neurosci 8:354-364*. [doi:10.1038/nn1403](https://doi.org/10.1038/nn1403), PMID 15696160. [rat; full text]
 - **G30** Zhou Z, Belluscio L (2008). Intrabulbar projecting external tufted cells mediate a timing-based mechanism that dynamically gates olfactory bulb output. *J Neurosci 28:9920-9928*. [doi:10.1523/jneurosci.3082-08.2008](https://doi.org/10.1523/jneurosci.3082-08.2008), PMID 18829950. [mouse; full text]
+- **G38** Christie JM, Bark C, Hormuzdi SG et al. (2005). Connexin36 mediates spike synchrony in olfactory bulb glomeruli. *Neuron 46:761-772*. [doi:10.1016/j.neuron.2005.04.030](https://doi.org/10.1016/j.neuron.2005.04.030), PMID 15924862. [mouse; full text]
+- **G39** Najac M, Sanz Diez A, Kumar A et al. (2015). Intraglomerular lateral inhibition promotes spike timing variability in principal neurons of the olfactory bulb. *J Neurosci 35:4319-4331*. [doi:10.1523/jneurosci.2181-14.2015](https://doi.org/10.1523/jneurosci.2181-14.2015), PMID 25762678. [mouse; full text]
+- **G40** Liu S, Puche AC, Shipley MT (2016). The Interglomerular Circuit Potently Inhibits Olfactory Bulb Output Neurons by Both Direct and Indirect Pathways. *J Neurosci 36:9604-9617*. [doi:10.1523/jneurosci.1763-16.2016](https://doi.org/10.1523/jneurosci.1763-16.2016), PMID 27629712. [mouse; full text]
 
 ## 3. Olfactory nerve synapse
 
 Transmitter release from sensory axon terminals and its regulation by experience.
 
 - **G11** Murphy GJ, Glickfeld LL, Balsen Z et al. (2004). Sensory neuron signaling to the brain: properties of transmitter release from olfactory nerve terminals. *J Neurosci 24:3023-3030*. [doi:10.1523/jneurosci.5745-03.2004](https://doi.org/10.1523/jneurosci.5745-03.2004), PMID 15044541. [rat; full text]
-- **G33** Vaaga CE, Westbrook GL (2016). Parallel processing of afferent olfactory sensory information. *J Physiol 594:6715-6732*. [doi:10.1113/jp272755](https://doi.org/10.1113/jp272755), PMID 27377344. [mouse; thesis version]
+- **G33** Vaaga CE, Westbrook GL (2016). Parallel processing of afferent olfactory sensory information. *J Physiol 594:6715-6732*. [doi:10.1113/jp272755](https://doi.org/10.1113/jp272755), PMID 27377344. [mouse; full text]
 - **G34** Tyler WJ, Petzold GC, Pal SK et al. (2007). Experience-dependent modification of primary sensory synapses in the mammalian olfactory bulb. *J Neurosci 27:9427-9438*. [doi:10.1523/jneurosci.0664-07.2007](https://doi.org/10.1523/jneurosci.0664-07.2007), PMID 17728456. [rat; full text]
 
 ## 4. Mitral and tufted cell output
@@ -76,15 +82,20 @@ Intrinsic properties, sniff timing and cortical projections of the bulb output n
 - **G32** Shusterman R, Smear MC, Koulakov AA et al. (2011). Precise olfactory responses tile the sniff cycle. *Nat Neurosci 14:1039-1044*. [doi:10.1038/nn.2877](https://doi.org/10.1038/nn.2877), PMID 21765422. [mouse; full text]
 - **G36** Igarashi KM, Ieki N, An M et al. (2012). Parallel mitral and tufted cell pathways route distinct odor information to different targets in the olfactory cortex. *J Neurosci 32:7970-7985*. [doi:10.1523/jneurosci.0154-12.2012](https://doi.org/10.1523/jneurosci.0154-12.2012), PMID 22674272. [mouse; full text]
 
-## 5. Deep bulb inhibition and cortical feedback
+## 5. Deep bulb inhibition, cortical feedback and neuromodulation
 
-Granule cells, parvalbumin cells of the external plexiform layer, and feedback from cortex.
+Granule cells, parvalbumin cells of the external plexiform layer, feedback from cortex, and inputs from the basal forebrain, raphe and locus coeruleus.
 
 - **G18** Isaacson JS, Strowbridge BW (1998). Olfactory reciprocal synapses: dendritic signaling in the CNS. *Neuron 20:749-761*. [doi:10.1016/s0896-6273(00)81013-2](https://doi.org/10.1016/s0896-6273(00)81013-2), PMID 9581766. [rat; full text]
 - **G19** Burton SD (2017). Inhibitory circuits of the mammalian main olfactory bulb. *J Neurophysiol 118:2034-2051*. [doi:10.1152/jn.00109.2017](https://doi.org/10.1152/jn.00109.2017), PMID 28724776. [review; full text]
 - **G22** Boyd AM, Sturgill JF, Poo C et al. (2012). Cortical feedback control of olfactory bulb circuits. *Neuron 76:1161-1174*. [doi:10.1016/j.neuron.2012.10.020](https://doi.org/10.1016/j.neuron.2012.10.020), PMID 23259951. [mouse; full text]
 - **G24** Kato HK, Gillet SN, Peters AJ et al. (2013). Parvalbumin-expressing interneurons linearly control olfactory bulb output. *Neuron 80:1218-1231*. [doi:10.1016/j.neuron.2013.08.036](https://doi.org/10.1016/j.neuron.2013.08.036), PMID 24239124. [mouse; full text]
 - **G31** Lage-Rupprecht V, Zhou L, Bianchini G et al. (2020). Presynaptic NMDARs cooperate with local spikes toward GABA release from the reciprocal olfactory bulb granule cell spine. *Elife 9:e63737*. [doi:10.7554/elife.63737](https://doi.org/10.7554/elife.63737), PMID 33252329. [rat; full text]
+- **G41** Sanz Diez A, Najac M, De Saint Jan D (2019). Basal forebrain GABAergic innervation of olfactory bulb periglomerular interneurons. *J Physiol 597:2547-2563*. [doi:10.1113/jp277811](https://doi.org/10.1113/jp277811), PMID 30920662. [mouse; full text]
+- **G42** Case DT, Burton SD, Gedeon JY et al. (2017). Layer- and cell type-selective co-transmission by a basal forebrain cholinergic projection to the olfactory bulb. *Nat Commun 8:652*. [doi:10.1038/s41467-017-00765-4](https://doi.org/10.1038/s41467-017-00765-4), PMID 28935940. [mouse; full text]
+- **G43** Castillo PE, Carleton A, Vincent JD et al. (1999). Multiple and opposing roles of cholinergic transmission in the main olfactory bulb. *J Neurosci 19:9180-9191*. [doi:10.1523/jneurosci.19-21-09180.1999](https://doi.org/10.1523/jneurosci.19-21-09180.1999), PMID 10531421. [mouse; full text]
+- **G44** Kapoor V, Provost AC, Agarwal P et al. (2016). Activation of raphe nuclei triggers rapid and distinct effects on parallel olfactory bulb output channels. *Nat Neurosci 19:271-282*. [doi:10.1038/nn.4219](https://doi.org/10.1038/nn.4219), PMID 26752161. [mouse; full text]
+- **G45** Zhou FW, Dong HW, Ennis M (2016). Activation of β-noradrenergic receptors enhances rhythmic bursting in mouse olfactory bulb external tufted cells. *J Neurophysiol 116:2604-2614*. [doi:10.1152/jn.00034.2016](https://doi.org/10.1152/jn.00034.2016), PMID 27628203. [mouse; full text]
 
 ## 6. Bulb-to-cortex connectivity
 
@@ -118,8 +129,21 @@ Afferent, recurrent and inhibitory connections within piriform cortex, and its q
 - **C13** Stokes CC, Isaacson JS (2010). From dendrite to soma: dynamic routing of inhibition by complementary interneuron microcircuits in olfactory cortex. *Neuron 67:452-465*. [doi:10.1016/j.neuron.2010.06.029](https://doi.org/10.1016/j.neuron.2010.06.029), PMID 20696382. [rat; full text]
 - **C17** Srinivasan S, Stevens CF (2018). The distributed circuit within the piriform cortex makes odor discrimination robust. *J Comp Neurol 526:2725-2743*. [doi:10.1002/cne.24492](https://doi.org/10.1002/cne.24492), PMID 30014545. [mouse; full text]
 - **X01** Srinivasan S, Stevens CF (2017). A quantitative description of the mouse piriform cortex. *bioRxiv*. [doi:10.1101/099002](https://doi.org/10.1101/099002). [mouse; preprint; full text]
+- **C20** Large AM, Vogler NW, Mielo S et al. (2016). Balanced feedforward inhibition and dominant recurrent inhibition in olfactory cortex. *Proc Natl Acad Sci U S A 113:2276-2281*. [doi:10.1073/pnas.1519295113](https://doi.org/10.1073/pnas.1519295113), PMID 26858458. [mouse; full text]
+- **C21** Jiang HH, Guo A, Chiu A et al. (2021). Target-specific control of piriform cortical output via distinct inhibitory circuits. *FASEB J 35:e21944*. [doi:10.1096/fj.202100757r](https://doi.org/10.1096/fj.202100757r), PMID 34569087. [mouse; full text]
+- **C22** Large AM, Kunz NA, Mielo SL et al. (2016). Inhibition by Somatostatin Interneurons in Olfactory Cortex. *Front Neural Circuits 10:62*. [doi:10.3389/fncir.2016.00062](https://doi.org/10.3389/fncir.2016.00062), PMID 27582691. [mouse; full text]
+- **C23** Canto-Bustos M, Friason FK, Bassi C et al. (2022). Disinhibitory Circuitry Gates Associative Synaptic Plasticity in Olfactory Cortex. *J Neurosci 42:2942-2950*. [doi:10.1523/jneurosci.1369-21.2021](https://doi.org/10.1523/jneurosci.1369-21.2021), PMID 35181596. [mouse; full text]
 
-## 9. Odour coding
+## 9. Long-range inputs to piriform cortex
+
+Fibres from the opposite piriform cortex, the anterior olfactory nucleus, entorhinal cortex and amygdala.
+
+- **C24** Haberly LB, Price JL (1978). Association and commissural fiber systems of the olfactory cortex of the rat. *J Comp Neurol 178:711-740*. [doi:10.1002/cne.901780408](https://doi.org/10.1002/cne.901780408), PMID 632378. [rat; full text]
+- **C25** Pedroncini O, Federman N, Marin-Burgin A (2024). Lateral entorhinal cortex afferents reconfigure the activity in piriform cortex circuits. *Proc Natl Acad Sci U S A 121:e2414038121*. [doi:10.1073/pnas.2414038121](https://doi.org/10.1073/pnas.2414038121), PMID 39570314. [mouse; full text]
+- **C26** Russo MJ, Franks KM, Oghaz R et al. (2020). Synaptic Organization of Anterior Olfactory Nucleus Inputs to Piriform Cortex. *J Neurosci 40:9414-9425*. [doi:10.1523/jneurosci.0965-20.2020](https://doi.org/10.1523/jneurosci.0965-20.2020), PMID 33115926. [mouse; full text]
+- **C27** Hagiwara A, Pal SK, Sato TF et al. (2012). Optophysiological analysis of associational circuits in the olfactory cortex. *Front Neural Circuits 6:18*. [doi:10.3389/fncir.2012.00018](https://doi.org/10.3389/fncir.2012.00018), PMID 22529781. [rat, some mouse anatomy; full text]
+
+## 10. Odour coding
 
 How odours are represented in piriform activity, and how stable that is.
 
@@ -128,9 +152,9 @@ How odours are represented in piriform activity, and how stable that is.
 - **S04** Bolding KA, Franks KM (2018). Recurrent cortical circuits implement concentration-invariant odor coding. *Science 361:eaat6904*. [doi:10.1126/science.aat6904](https://doi.org/10.1126/science.aat6904), PMID 30213885. [mouse; full text]
 - **S05** Bolding KA, Franks KM (2017). Complementary codes for odor identity and intensity in olfactory cortex. *Elife 6:e22630*. [doi:10.7554/elife.22630](https://doi.org/10.7554/elife.22630), PMID 28379135. [mouse; full text]
 - **S10** Bolding KA, Nagappan S, Han BX et al. (2020). Recurrent circuitry is required to stabilize piriform cortex odor representations across brain states. *Elife 9:e53125*. [doi:10.7554/elife.53125](https://doi.org/10.7554/elife.53125), PMID 32662420. [mouse; full text]
-- **S13** Schoonover CE, Ohashi SN, Axel R et al. (2021). Representational drift in primary olfactory cortex. *Nature 594:541-546*. [doi:10.1038/s41586-021-03628-7](https://doi.org/10.1038/s41586-021-03628-7), PMID 34108681. [mouse; preprint version]
+- **S13** Schoonover CE, Ohashi SN, Axel R et al. (2021). Representational drift in primary olfactory cortex. *Nature 594:541-546*. [doi:10.1038/s41586-021-03628-7](https://doi.org/10.1038/s41586-021-03628-7), PMID 34108681. [mouse; full text]
 
-## 10. Plasticity, learning and neuromodulation
+## 11. Plasticity, learning and neuromodulation
 
 Long-term potentiation, learning-related change and acetylcholine.
 
@@ -140,18 +164,18 @@ Long-term potentiation, learning-related change and acetylcholine.
 - **S11** Saar D, Grossman Y, Barkai E (1999). Reduced synaptic facilitation between pyramidal neurons in the piriform cortex after odor learning. *J Neurosci 19:8616-8622*. [doi:10.1523/jneurosci.19-19-08616.1999](https://doi.org/10.1523/jneurosci.19-19-08616.1999), PMID 10493761. [rat; full text]
 - **S12** Lepousez G, Nissant A, Bryant AK et al. (2014). Olfactory learning promotes input-specific synaptic plasticity in adult-born neurons. *Proc Natl Acad Sci U S A 111:13984-13989*. [doi:10.1073/pnas.1404991111](https://doi.org/10.1073/pnas.1404991111), PMID 25189772. [mouse; full text]
 
-## 11. Sleep, sharp waves and oscillations
+## 12. Sleep, sharp waves and oscillations
 
 Slow-wave sleep, replay, sharp waves and gamma rhythms.
 
 - **S01** Manabe H, Kusumoto-Yoshida I, Ota M et al. (2011). Olfactory cortex generates synchronized top-down inputs to the olfactory bulb during slow-wave sleep. *J Neurosci 31:8123-8133*. [doi:10.1523/jneurosci.6578-10.2011](https://doi.org/10.1523/jneurosci.6578-10.2011), PMID 21632934. [rat; full text]
-- **S02** Katori K, Manabe H, Nakashima A et al. (2018). Sharp wave-associated activity patterns of cortical neurons in the mouse piriform cortex. *Eur J Neurosci 48:3246-3254*. [doi:10.1111/ejn.14099](https://doi.org/10.1111/ejn.14099), PMID 30075483. [mouse; preprint version]
+- **S02** Katori K, Manabe H, Nakashima A et al. (2018). Sharp wave-associated activity patterns of cortical neurons in the mouse piriform cortex. *Eur J Neurosci 48:3246-3254*. [doi:10.1111/ejn.14099](https://doi.org/10.1111/ejn.14099), PMID 30075483. [mouse; full text]
 - **S03** Barnes DC, Wilson DA (2014). Sleep and olfactory cortical plasticity. *Front Behav Neurosci 8:134*. [doi:10.3389/fnbeh.2014.00134](https://doi.org/10.3389/fnbeh.2014.00134), PMID 24795585. [review; full text]
 - **S06** Gonzalez J, Torterolo P, Tort ABL (2023). Mechanisms and functions of respiration-driven gamma oscillations in the primary olfactory cortex. *Elife 12:e83044*. [doi:10.7554/elife.83044](https://doi.org/10.7554/elife.83044), PMID 36806332. [mouse; full text]
 - **S14** Manabe H, Mori K (2013). Sniff rhythm-paced fast and slow gamma-oscillations in the olfactory bulb: relation to tufted and mitral cells and behavioral states. *J Neurophysiol 110:1593-1599*. [doi:10.1152/jn.00379.2013](https://doi.org/10.1152/jn.00379.2013), PMID 23864376. [rat; full text]
 - **S15** Barnes DC, Wilson DA (2014). Slow-wave sleep-imposed replay modulates both strength and precision of memory. *J Neurosci 34:5134-5142*. [doi:10.1523/jneurosci.5274-13.2014](https://doi.org/10.1523/jneurosci.5274-13.2014), PMID 24719093. [rat; full text]
 
-## 12. Computational papers
+## 13. Computational papers
 
 Model descriptions cited directly as papers. The matching code, where archived, is in the next section.
 
@@ -159,7 +183,7 @@ Model descriptions cited directly as papers. The matching code, where archived, 
 - **G37** Li G, Cleland TA (2017). A coupled-oscillator model of olfactory bulb gamma oscillations. *PLoS Comput Biol 13:e1005760*. [doi:10.1371/journal.pcbi.1005760](https://doi.org/10.1371/journal.pcbi.1005760), PMID 29140973. [model; full text]
 - **M10** Stern M, Bolding KA, Abbott LF et al. (2018). A transformation from temporal to ensemble coding in a model of piriform cortex. *Elife 7:e34831*. [doi:10.7554/elife.34831](https://doi.org/10.7554/elife.34831), PMID 29595470. [model; full text]
 
-## 13. ModelDB archives
+## 14. ModelDB archives
 
 Code archives, not experimental evidence. The commit is the version of the `ModelDBRepository` GitHub copy inspected on 31 December 2026. None of the models has been run.
 
@@ -195,12 +219,12 @@ Code archives, not experimental evidence. The commit is the version of the `Mode
 
 - **M18** [ModelDB 181032](https://modeldb.science/181032), [code](https://github.com/ModelDBRepository/181032) at `3415a46`, Brian, Python. Paper: Trieu BH, Kramár EA, Cox CD, Jia Y, Wang W, Gall CM, Lynch G (2015). Pronounced differences in signal processing and synaptic plasticity between piriform-hippocampal network stages: a prominent role for adenosine. [doi:10.1113/JP270398](https://doi.org/10.1113/JP270398).
 
-## 14. Datasets
+## 15. Datasets
 
 - **D01** [Allen Brain Cell Atlas](https://alleninstitute.github.io/abc_atlas_access/). Paper: Yao Z, van Velthoven CTJ, Kunst M et al. (2023). A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain. *Nature 624:317-332*. [doi:10.1038/s41586-023-06812-z](https://doi.org/10.1038/s41586-023-06812-z), PMID 38092916. [mouse; not searched]
 - **D02** [CRCNS pcx-1](https://crcns.org/data-sets/pcx/pcx-1), simultaneous bulb and piriform recordings by Bolding and Franks. Source data for `S04` and re-analysed in `S06`. The page was reachable; the data were not downloaded.
 
-## 15. Supporting papers without an atlas ID
+## 16. Supporting papers without an atlas ID
 
 Cited inline in the Markdown reference. They should receive IDs when the content moves into the app's data files.
 

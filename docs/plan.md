@@ -4,15 +4,13 @@ Status: proposal, 31 December 2026. Nothing here has been built. **Accuracy come
 
 ## Where things stand
 
-Updated 1 January 2027. Phase 1 is under way. All 72 cited papers have been read (4 as a preprint or thesis). Neither atlas file has been changed yet.
+Updated 1 January 2027. The planned checks of phase 1 are done, with two small gaps listed below. All 88 cited papers have been read, corrections and new papers are in, and the wording of the cell, coding, plasticity and state tables has been checked. Of 63 connections, 53 are supported, 7 partly supported and 3 have no source.
 
 Next steps, in order:
 
-1. Get approval for the 16 candidate papers listed in [verification.md](verification.md). None may be added to the atlas before that.
-2. Read the PDFs from the second download list, `tmp/papers-to-download.html`: 10 candidates and 4 published versions. They go in `tmp/papers/`. Open text copies of the other 6 candidates are already there, but have only been searched for the relevant results, not read in full.
-3. Get approval for the 17 corrections in verification.md, then apply them to both atlas files together. Add rat flags and the missing measurements in the same pass.
-4. Check the wording of the cell, coding, plasticity and state tables sentence by sentence. This needs no new papers.
-5. Leave PCx14 and PCx23 marked unknown unless a source turns up.
+1. Close the two gaps that need PDFs: the sleep-staging bands in `S01`, and a few descriptive words from `C03` and `C06`. See "Not checked" in [verification.md](verification.md).
+2. Leave OB18, PCx14 and PCx23 marked unknown unless a source turns up.
+3. Phase 2 then needs a decision on the technology (see "On hold" in [AGENTS.md](../AGENTS.md)).
 
 Update this section whenever a step is finished.
 
@@ -28,10 +26,10 @@ It will not run simulations. It prepares and documents their inputs.
 
 ## What is wrong with the current version
 
-- The same content sits in two files that must be edited by hand in step.
+- The same content sits in the Markdown reference, its HTML reading edition and the HTML atlas. `scripts/build_html.py` builds the HTML from the Markdown, but a few parts of the HTML atlas are still edited by hand.
 - Numbers are stored as sentences ("70.7 ± 9.5 pA (n=29)"), so they cannot be sorted, converted or exported.
-- Species, age and preparation are often missing. A rat value can look like a mouse value.
-- Nothing shows whether a number has been checked. [verification.md](verification.md) lists 17 corrections and the claims still unsupported.
+- Age and preparation are often missing. Rat sources are flagged, but only as text.
+- Nothing shows whether a number has been checked. [verification.md](verification.md) lists the claims still unsupported.
 
 ## Data first
 
@@ -97,7 +95,7 @@ This needs Vite, TypeScript, a schema checker and a test runner as development d
 | Phase | Work | Done when |
 |---|---|---|
 | 0. Groundwork | References classified, first verification pass, update procedure | Done |
-| 1. Finish checking | Choose among the candidate sources in verification.md and read them; settle the 19 connections not yet fully supported; apply the 17 corrections | Every E and M value is confirmed, corrected, or visibly marked unchecked |
+| 1. Finish checking | Done: new sources, corrections, rat flags. Done: wording check of the tables. Left: two small gaps listed in verification.md | Every E and M value is confirmed, corrected, or visibly marked unchecked |
 | 2. Data | Move content into the data files with automatic checks | Checks pass, and every row of the old files is accounted for |
 | 3. Core app | Map, cell and connection pages, sources, search, light/dark | It replaces the old HTML with nothing lost |
 | 4. Modelling | Compare, model builder, JSON/CSV export, then NetPyNE | An exported small network loads in NetPyNE with the right units |
@@ -107,7 +105,7 @@ Phase 2 waits for phase 1. The old files stay until phase 3 is accepted.
 
 ## Main risks
 
-- **Unsupported connections.** 19 of 61 connection rows are wrongly cited, partly supported or without a source.
+- **Unsupported connections.** 10 of 63 connection rows are only partly supported or have no source.
 - **False precision.** Most values come from young animals in slices. The app must show conditions beside the number, not behind a click.
 - **Gaps in the model builder.** Many connections have no measured strength or probability. The builder must leave them blank rather than fill in a default.
 
